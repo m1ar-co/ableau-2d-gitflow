@@ -14,3 +14,9 @@ def f26(a):  # minimum des maximums des lignes
     return (f"Maximums des lignes : {maxs}\n"
             f"Minimum : {v} (ligne {i + 1}, colonne {a[i].index(v) + 1})")
      "a": ("  minimumn des maximums des lignes")
+def f29(a):  # remplacer les éléments < somme de la 1re ligne (calculee avant)
+    s = sum(a[0])
+    for ligne in a:
+        ligne[:] = [max(v, s) for v in ligne]
+    return f"Somme de la première ligne : {s}\nTableau modifié :\n{afficher(a)}"
+"a":( remplacer les elements inferieurs de la somme de la 1re ligne ( calculee avant)
