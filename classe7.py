@@ -7,4 +7,10 @@ def f9(a):  # somme au-dessus de la diagonale principale (j > i)
     return ("Somme au-dessus de la diagonale principale : "
             f"{sum(v for i, ligne in enumerate(a) for j, v in enumerate(ligne) if j > i)}")
     "b": ("Somme au-dessus de la diagonale principale", f9),
-s
+def f26(a):  # minimum des maximums des lignes
+    maxs = [max(ligne) for ligne in a]
+    v = min(maxs)
+    i = maxs.index(v)
+    return (f"Maximums des lignes : {maxs}\n"
+            f"Minimum : {v} (ligne {i + 1}, colonne {a[i].index(v) + 1})")
+     "a": ("  minimumn des maximums des lignes")
