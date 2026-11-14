@@ -20,3 +20,8 @@ def f29(a):  # remplacer les éléments < somme de la 1re ligne (calculee avant)
         ligne[:] = [max(v, s) for v in ligne]
     return f"Somme de la première ligne : {s}\nTableau modifié :\n{afficher(a)}"
 "a":( remplacer les elements inferieurs de la somme de la 1re ligne ( calculee avant)
+
+def f31(a):  # positifs des lignes sans zéro
+    return ("Somme des positifs des lignes sans zéro : "
+            f"{sum(v for ligne in a if 0 not in ligne for v in ligne if v > 0)}")
+"a":("positifs des lignes sans zero")
